@@ -1,0 +1,11 @@
+{
+  "startUrls": [
+    {
+      "url": "REPLACE_WITH_G2_PRODUCT_REVIEWS_URL"
+    }
+  ],
+  "maxReviews": 10,
+  "sort": "most_recent",
+  "includeReviewerDetails": true,
+  "includeVendorResponses": true
+}

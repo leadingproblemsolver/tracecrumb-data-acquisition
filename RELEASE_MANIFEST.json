@@ -1,0 +1,322 @@
+{
+  "release": "tracecrumb-data-acquisition-1.0.0",
+  "generated_at": "2026-07-26T00:00:00Z",
+  "file_count": 61,
+  "files": [
+    {
+      "path": ".dockerignore",
+      "size_bytes": 105,
+      "sha256": "07754f22252fb19d758502bbeb9c11a9f795049b0c74dbb871410b4ff57a303e"
+    },
+    {
+      "path": ".env.example",
+      "size_bytes": 162,
+      "sha256": "f1fc1e2b9a7143e8a4a9925a08fa471466179bc8014ee9268397b0163e2c4c00"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "size_bytes": 808,
+      "sha256": "05cb02c662a408c5cb3e757f9b24639234f79f1effdd9f27377a8e8b54fc0f57"
+    },
+    {
+      "path": ".gitignore",
+      "size_bytes": 119,
+      "sha256": "3fe45d485c466e9452ec41a8e13be08b725c0f5bfd3e85ba8ac7ad73093fde08"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size_bytes": 361,
+      "sha256": "557f15c42e1f147f846d9ed5826f9dbd7a5481fbf95e9789600d34a821a472b8"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "size_bytes": 317,
+      "sha256": "36b2f11296a2677675f0e0e9aef603965d35ca87aaf610d06447f83f2034c110"
+    },
+    {
+      "path": "Dockerfile",
+      "size_bytes": 409,
+      "sha256": "b6751c15de5e124c6851650aceceddee8235c35b196dfd3112ba7d75a836ed3b"
+    },
+    {
+      "path": "Makefile",
+      "size_bytes": 479,
+      "sha256": "1ea341186680ec7c002dcd8f4a559a40a19539c8f85c3049d172bd09b9a5a9fc"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 4605,
+      "sha256": "851e1735318a5f4ac1a6e25945b2caea94e0b7e75df44dd56541c9120d2a0117"
+    },
+    {
+      "path": "SECURITY.md",
+      "size_bytes": 284,
+      "sha256": "f2243e48625ffcd22a2d16396bee849cf98e730e4fa50538efded3b626da1cc9"
+    },
+    {
+      "path": "VALIDATION_REPORT.md",
+      "size_bytes": 4105,
+      "sha256": "09aaaaa5776f769022d7f47821f3d5c235d064e46491837005036f3082493d47"
+    },
+    {
+      "path": "_build_backend.py",
+      "size_bytes": 4435,
+      "sha256": "e1275c95d5e7cf250d7589c152c8bab58bae372e1bc9d80d0ccdbb2978de0398"
+    },
+    {
+      "path": "compose.yaml",
+      "size_bytes": 229,
+      "sha256": "59dd49ef8c875761ffce16b50ed50fb6a850169a4ad66110285df487ea15e91d"
+    },
+    {
+      "path": "configs/acceptance_tests.json",
+      "size_bytes": 2121,
+      "sha256": "0a8bca67aef5564528a739f05a6c1bbeff090708c7b99a6da183aea33708e98d"
+    },
+    {
+      "path": "configs/apify/actor_map.json",
+      "size_bytes": 5654,
+      "sha256": "eeceeb03441f83f58c200068fb8b8e7cda1b358331470b51dff8c94c10f97575"
+    },
+    {
+      "path": "configs/apify/inputs/architecture_article_discovery.json",
+      "size_bytes": 362,
+      "sha256": "d75e936f7d2482e0468d0b58fe60cbc4a7122fccf9bf1fcf3ea60506eedbedd9"
+    },
+    {
+      "path": "configs/apify/inputs/feature_request_discovery.json",
+      "size_bytes": 329,
+      "sha256": "79bf667a80a284568c9b5f27e055fc7758acaf8786a187fedb0102b62f9d5bf0"
+    },
+    {
+      "path": "configs/apify/inputs/github_issues_pilot.json",
+      "size_bytes": 244,
+      "sha256": "47df4c60ba321a9cc072deb9a798e8bf85f9885083ae8896193cd03eafdf0ce4"
+    },
+    {
+      "path": "configs/apify/inputs/incident_report_discovery.json",
+      "size_bytes": 299,
+      "sha256": "70250cfdbbcda78478b978ca22f8bda79bc9c61f34330a0f89d1190bcdf5ff7c"
+    },
+    {
+      "path": "configs/apify/inputs/linkedin_pilot.json",
+      "size_bytes": 203,
+      "sha256": "980361225992963f46de4367b241fb46caca6c47ec9a121f8f42b3c430535629"
+    },
+    {
+      "path": "configs/apify/inputs/reddit_pilot.json",
+      "size_bytes": 339,
+      "sha256": "14c71925eeaf783d2d8dc03a7899c1a8a1282e2d48399d3474ed3dbf7979dcf5"
+    },
+    {
+      "path": "configs/apify/storage_contract.json",
+      "size_bytes": 1045,
+      "sha256": "260c0213e16da65c24c89cf17a281eb34f9bb6992c9d41653ece0c46f89f69f1"
+    },
+    {
+      "path": "configs/apify/templates/common_run.template.json",
+      "size_bytes": 533,
+      "sha256": "d377e3b433c068d14c6374e6f560ed9993aedae0fc8ff63666ed2a875899f84d"
+    },
+    {
+      "path": "configs/apify/templates/g2_reviews.template.json",
+      "size_bytes": 200,
+      "sha256": "912f26775b91e4ababf6b01de3840ad3e4d09401ef1a6fc100996e4bfd4893ca"
+    },
+    {
+      "path": "configs/apify/templates/repository_search.template.json",
+      "size_bytes": 74,
+      "sha256": "dbfa898698351b2f31d160b79e78ea7f2437b8aa2be9714905f1359ef76db8f8"
+    },
+    {
+      "path": "configs/apify/templates/run_manifest.template.json",
+      "size_bytes": 591,
+      "sha256": "9f7e5d8af7e35b98b57bf87c680665ff3c13b3bc6f81406febc5b8d697d05a79"
+    },
+    {
+      "path": "configs/apify/templates/single_page.template.json",
+      "size_bytes": 448,
+      "sha256": "500daabb694bec3730faff096648f870e70e79223d0a7a58ac7ca03870bfb240"
+    },
+    {
+      "path": "configs/apify/templates/youtube_transcript.template.json",
+      "size_bytes": 107,
+      "sha256": "cd0726f26b2c58bfb05e1aa7abb40352a8e11dfce8535be9f9b5b72df25f93a5"
+    },
+    {
+      "path": "configs/apollo/00_run_manifest.csv",
+      "size_bytes": 1441,
+      "sha256": "9b7cfafbc088e642cd638264562725319f4f87eabb6ffeca73ca47e3831bc9b7"
+    },
+    {
+      "path": "configs/apollo/01_TC_S1_Practitioner_Evidence_people_api.csv",
+      "size_bytes": 1653,
+      "sha256": "8be377d64499710dea44e2a9f088a41bccc91dfe78ebfc64a05f5418d5cb9d01"
+    },
+    {
+      "path": "configs/apollo/02_TC_S2_Operational_Owners_people_api.csv",
+      "size_bytes": 1710,
+      "sha256": "8cd51d77d9a793cc7a566b704dc7c4ad074888d3878d0d6c8ca931a0fe378db9"
+    },
+    {
+      "path": "configs/apollo/03_TC_S3_CTO_Technical_Founder_people_api.csv",
+      "size_bytes": 1328,
+      "sha256": "31c4aecda777c6ae2697efc147ef8ff377d8886cf6864efb978e20f575490da8"
+    },
+    {
+      "path": "configs/apollo/04_TC_S3_VP_Head_Engineering_people_api.csv",
+      "size_bytes": 1401,
+      "sha256": "43888bf228e8c32f4d4b9da6aa3bf7bb97ea9931954bfe12637e73a19982ec18"
+    },
+    {
+      "path": "configs/apollo/05_TC_S4_Incident_Tool_Ecosystem_people_api.csv",
+      "size_bytes": 1321,
+      "sha256": "cc88f30b7f18d89e32a3e314ff10430121620363cae6021de28f170c63bfc0d3"
+    },
+    {
+      "path": "configs/apollo/06_TC_S5_Triggered_Accounts_organization_api.csv",
+      "size_bytes": 1494,
+      "sha256": "559fbcb042e92b9a0e85902a9561f1410367ade2a08aef11cc0bacc850b3b6c9"
+    },
+    {
+      "path": "configs/apollo/07_TC_S5_Triggered_Account_People_people_api.csv",
+      "size_bytes": 1390,
+      "sha256": "da28789a85686f3a070ab03ed14cb863b96b8511f25f9a9b772b0f3a8ebfadd9"
+    },
+    {
+      "path": "docs/API_COMPATIBILITY.md",
+      "size_bytes": 1413,
+      "sha256": "1a0bad04b570978162cf0045e6ba88c8f7f9e9b94d0736233694ff3c2457ba52"
+    },
+    {
+      "path": "docs/ASSUMPTIONS_AND_RISKS.md",
+      "size_bytes": 1981,
+      "sha256": "830dd0371ea95852690969a7026ba843b405cb7485e73ec47f1221bf5a7f66c7"
+    },
+    {
+      "path": "docs/DATA_CONTRACT.md",
+      "size_bytes": 1243,
+      "sha256": "9668f3d45a3cb5d56b260da57bd55d88ce58409cc804a4a324d162a28c2bbf58"
+    },
+    {
+      "path": "docs/DEPLOYMENT.md",
+      "size_bytes": 1534,
+      "sha256": "f78429d00ea2b4a6b34d043f126a5087dadda290f43c29535790016a60b76037"
+    },
+    {
+      "path": "docs/OPERATIONS.md",
+      "size_bytes": 1615,
+      "sha256": "bd8cc2295b72de9b72b67ef0da031e5678e28d3b0ac9379a277d6df2c91cba25"
+    },
+    {
+      "path": "docs/SECURITY_PRIVACY.md",
+      "size_bytes": 804,
+      "sha256": "9bbbbc31716255b8a83ac23393bc8d3304c93eafa322b3d44363937d394afe7f"
+    },
+    {
+      "path": "pyproject.toml",
+      "size_bytes": 713,
+      "sha256": "1b071e876f7b788bd0aef5c9d72879363b04774b2cb2cea06e8c9fd20198a091"
+    },
+    {
+      "path": "reference/tracecrumb-first60.project.yaml",
+      "size_bytes": 33418,
+      "sha256": "a0a9e9d818eec7489cb17459d8c65aa04bf9a4fe25f68838d17345443fc940b6"
+    },
+    {
+      "path": "scripts/run_apollo_searches.ps1",
+      "size_bytes": 306,
+      "sha256": "773683357d1d443f5401acb433d5a19ca4e3c47ed20f197facda3509ec35c1d6"
+    },
+    {
+      "path": "src/tracecrumb_acquisition/__init__.py",
+      "size_bytes": 67,
+      "sha256": "25573e57eaddbddbaa520d0c35e8c00f4a9c70809dcf2c2e52ec2717ab685092"
+    },
+    {
+      "path": "src/tracecrumb_acquisition/__main__.py",
+      "size_bytes": 48,
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    {
+      "path": "src/tracecrumb_acquisition/apify.py",
+      "size_bytes": 5765,
+      "sha256": "fd3d61ccabbad8cd36c33a505b1184a0c44aab264e78665058a884da2d24bb9b"
+    },
+    {
+      "path": "src/tracecrumb_acquisition/apollo.py",
+      "size_bytes": 13412,
+      "sha256": "e8e94d1fade431e8f3ea851d45745ecd06fbf0f73ed85dc2b091861d843c18e2"
+    },
+    {
+      "path": "src/tracecrumb_acquisition/cli.py",
+      "size_bytes": 7668,
+      "sha256": "2f48e303fe695bbbd57b8ac589d4242d0648eb5de45031a8e9d8664d36f25373"
+    },
+    {
+      "path": "src/tracecrumb_acquisition/common.py",
+      "size_bytes": 2962,
+      "sha256": "5daa68a356826a531820cdc812b7f9630906ea55e6eafc1b47c6b428338af628"
+    },
+    {
+      "path": "src/tracecrumb_acquisition/errors.py",
+      "size_bytes": 409,
+      "sha256": "b97345c49d5d05923137b7693e794cd2c99433eb05a2a8b7d724e4440509b09c"
+    },
+    {
+      "path": "src/tracecrumb_acquisition/http.py",
+      "size_bytes": 2773,
+      "sha256": "abda0ae1ffe384a4b4a506bdd7c53a0e91fc01b638fa31eb3bc0c1587e8e04ef"
+    },
+    {
+      "path": "src/tracecrumb_acquisition/py.typed",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/tracecrumb_acquisition/quality.py",
+      "size_bytes": 8548,
+      "sha256": "878903219b0e2900cb91380d87dcd1ae7308fcce531138664b9444bd192135d1"
+    },
+    {
+      "path": "src/tracecrumb_acquisition/validation.py",
+      "size_bytes": 3439,
+      "sha256": "d4cb32f8aced73deaaa729bc3d19e0cc601675788210014da478daa13ec82f75"
+    },
+    {
+      "path": "tests/test_apify.py",
+      "size_bytes": 1531,
+      "sha256": "58d79faa4379e0b9991e4d0cf270dc530fcfd46c01df92fa1f8d788345ce2393"
+    },
+    {
+      "path": "tests/test_apollo.py",
+      "size_bytes": 2980,
+      "sha256": "aaa4e47ceccf7dacaff3b32a6b1a64a92b433137a201017bd918a0b3532fd90e"
+    },
+    {
+      "path": "tests/test_quality.py",
+      "size_bytes": 1805,
+      "sha256": "6ec1ae0e68115a81d159898b035ecd3f5f8e36a26c10efca054805df69ef80eb"
+    },
+    {
+      "path": "tests/test_validation.py",
+      "size_bytes": 381,
+      "sha256": "d7887d382d19712811a2b20d0f052e954d97df077214db377839f60fbeeda739"
+    },
+    {
+      "path": "var/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "validation": {
+    "tests_passed": 13,
+    "tests_failed": 0,
+    "apollo_dry_runs": 7,
+    "static_validation": "pass",
+    "clean_install": "pass",
+    "reproducible_wheel": "pass",
+    "live_provider_calls": "not_run_credentials_unavailable",
+    "container_runtime": "not_run_runtime_unavailable"
+  }
+}

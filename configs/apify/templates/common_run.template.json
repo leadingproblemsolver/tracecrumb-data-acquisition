@@ -1,0 +1,20 @@
+{
+  "run_config": {
+    "project_id": "tracecrumb-first-60",
+    "environment": "pilot",
+    "search_batch_id": "REPLACE_WITH_BATCH_ID",
+    "category": "REPLACE_WITH_CATEGORY",
+    "target_raw_items": 10,
+    "max_cost_usd": 5,
+    "fail_on_missing_primary_content": true,
+    "fail_on_missing_url": true,
+    "fail_on_missing_timestamp": true
+  },
+  "provenance": {
+    "actor_id": "REPLACE_WITH_ACTOR_ID",
+    "actor_task_id": null,
+    "actor_run_id": null,
+    "query": "REPLACE_WITH_EXACT_QUERY",
+    "collected_at": null
+  }
+}

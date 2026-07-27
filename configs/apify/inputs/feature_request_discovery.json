@@ -1,0 +1,11 @@
+{
+  "queries": "(\"feature request\" OR \"please add\") (incident response OR on-call OR runbook OR alerting)",
+  "resultsPerPage": 10,
+  "maxPagesPerQuery": 1,
+  "languageCode": "en",
+  "countryCode": "us",
+  "mobileResults": false,
+  "includeUnfilteredResults": false,
+  "saveHtml": false,
+  "saveHtmlToKeyValueStore": false
+}

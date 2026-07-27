@@ -1,0 +1,11 @@
+{
+  "queries": "(\"incident response architecture\" OR \"on-call platform architecture\" OR \"reliability decision support\") after:2020-12-31",
+  "resultsPerPage": 10,
+  "maxPagesPerQuery": 1,
+  "languageCode": "en",
+  "countryCode": "us",
+  "mobileResults": false,
+  "includeUnfilteredResults": false,
+  "saveHtml": false,
+  "saveHtmlToKeyValueStore": false
+}

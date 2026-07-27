@@ -1,0 +1,21 @@
+{
+  "startUrls": [
+    {
+      "url": "REPLACE_WITH_CANONICAL_URL"
+    }
+  ],
+  "maxCrawlPages": 1,
+  "crawlerType": "playwright:adaptive",
+  "includeUrlGlobs": [],
+  "excludeUrlGlobs": [],
+  "maxCrawlDepth": 0,
+  "htmlTransformer": "readableText",
+  "readableTextCharThreshold": 250,
+  "removeCookieWarnings": true,
+  "keepUrlFragments": false,
+  "saveHtml": false,
+  "saveMarkdown": true,
+  "proxyConfiguration": {
+    "useApifyProxy": true
+  }
+}

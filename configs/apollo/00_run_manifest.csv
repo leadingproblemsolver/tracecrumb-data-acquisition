@@ -1,0 +1,8 @@
+run_order,config_file,search_name,endpoint_type,credit_behavior,depends_on,expected_output
+1,01_TC_S1_Practitioner_Evidence_people_api.csv,TC_01_S1_Practitioner_Evidence,People API Search,No search-credit cost; no email/phone returned,,01_TC_S1_Practitioner_Evidence_results.csv
+2,02_TC_S2_Operational_Owners_people_api.csv,TC_02_S2_Operational_Owners,People API Search,No search-credit cost; no email/phone returned,,02_TC_S2_Operational_Owners_results.csv
+3,03_TC_S3_CTO_Technical_Founder_people_api.csv,TC_03_S3_CTO_Technical_Founder,People API Search,No search-credit cost; no email/phone returned,,03_TC_S3_CTO_Technical_Founder_results.csv
+4,04_TC_S3_VP_Head_Engineering_people_api.csv,TC_04_S3_VP_Head_Engineering,People API Search,No search-credit cost; no email/phone returned,,04_TC_S3_VP_Head_Engineering_results.csv
+5,05_TC_S4_Incident_Tool_Ecosystem_people_api.csv,TC_05_S4_Incident_Tool_Ecosystem,People API Search,No search-credit cost; no email/phone returned,,05_TC_S4_Incident_Tool_Ecosystem_results.csv
+6,06_TC_S5_Triggered_Accounts_organization_api.csv,TC_06_S5_Triggered_Accounts,Organization Search,Consumes 1 Apollo credit per returned page,,06_TC_S5_Triggered_Accounts_results.csv
+7,07_TC_S5_Triggered_Account_People_people_api.csv,TC_07_S5_Triggered_Account_People,People API Search,No search-credit cost; no email/phone returned,06_TC_S5_Triggered_Accounts_results.csv,07_TC_S5_Triggered_Account_People_results.csv

@@ -1,0 +1,19 @@
+{
+  "searches": [
+    "\"same incident again\""
+  ],
+  "startUrls": [],
+  "maxItems": 10,
+  "maxPostCount": 10,
+  "maxComments": 30,
+  "maxCommunitiesCount": 0,
+  "maxUserCount": 0,
+  "sort": "relevance",
+  "includeNSFW": false,
+  "proxyConfiguration": {
+    "useApifyProxy": true,
+    "apifyProxyGroups": [
+      "RESIDENTIAL"
+    ]
+  }
+}

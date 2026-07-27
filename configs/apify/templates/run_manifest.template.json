@@ -1,0 +1,25 @@
+{
+  "source_category": "REPLACE",
+  "target_count": 0,
+  "selected_actor_id": "REPLACE",
+  "backup_actor_id": "REPLACE",
+  "selection_reason": "",
+  "credentials_required": false,
+  "input_mode": "",
+  "queries": [],
+  "planned_results_per_query": 10,
+  "oversampling_target": 0,
+  "expected_output_fields": [],
+  "known_limitations": [],
+  "pilot": {
+    "records_returned": 0,
+    "full_content_count": 0,
+    "canonical_url_count": 0,
+    "timestamp_count": 0,
+    "relevance_pass_count": 0,
+    "duplicates": 0,
+    "blocked": 0,
+    "acceptance_rate": 0,
+    "decision": "pending"
+  }
+}

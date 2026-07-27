@@ -1,0 +1,11 @@
+{
+  "searchTerms": [
+    "\"incident context\" in:title,body is:issue created:>=2021-01-01"
+  ],
+  "repositoryUrls": [],
+  "organizationUrls": [],
+  "maxResults": 10,
+  "includeComments": true,
+  "includePullRequests": false,
+  "state": "all"
+}

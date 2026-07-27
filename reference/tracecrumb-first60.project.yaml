@@ -1,0 +1,901 @@
+# TraceCrumb First-60 — Canonical Project YAML
+# Generated from the uploaded repository, not from positioning copy alone.
+# Truth statuses distinguish implemented behavior, tested-but-unwired components,
+# planned deployment work, and known defects.
+
+schema:
+  name: project_engineering_specification
+  version: 1.0.0
+  generated_on: '2026-07-25'
+  timezone: Asia/Qatar
+  source_repository: TraceCrumb-f60-v1-main
+  truth_statuses:
+  - implemented
+  - implemented_not_wired
+  - partially_implemented
+  - documented
+  - planned
+  - deferred
+  - known_defect
+  truth_rule: Current behavior, tested-but-unwired components, deployment prerequisites, and future intent must remain
+    explicitly distinguishable.
+project_identity:
+  id: tracecrumb_first60
+  name: TraceCrumb First-60
+  repository_name: TraceCrumb-f60-v1-main
+  package_name: tracecrumb-first60
+  version: 1.0.0
+  current_stage: local_deployable_mvp_not_live_verified
+  project_type:
+  - incident_response_developer_tool
+  - decision_support_system
+  - organizational_memory_system
+  - human_in_the_loop_ai_application
+  - supabase_backed_web_application
+  one_liner: TraceCrumb converts a live incident symptom and prior operational memory into a provenance-bearing first
+    diagnostic branch with checks, abort conditions, confidence, and outcome capture.
+  system_thesis: The highest-cost early incident failure is often not alert detection but choosing the wrong first
+    diagnostic branch because prior evidence, failed approaches, and successful resolutions are fragmented or unavailable
+    under pressure.
+  product_tagline: Incident memory for the first 60 seconds.
+  primary_users:
+  - site_reliability_engineers
+  - devops_engineers
+  - platform_engineers
+  - infrastructure_engineers
+  - on_call_engineers
+  - incident_commanders
+  - engineering_managers_responsible_for_reliability
+  primary_buyer_hypotheses:
+  - engineering_leadership_at_infrastructure_heavy_teams
+  - platform_and_reliability_teams_with_repeated_incident_patterns
+  - technical_founders_operating_production_systems
+  direct_project_benefit:
+    improves_core_user_result: true
+    reduces_operational_risk: true
+    creates_external_proof: true
+    accelerates_validation: true
+    creates_reusable_infrastructure: true
+    explanation: The repository supplies an executable product surface, durable state model, AI fallback path, organizational
+      graph, recommendation outcomes, and distribution telemetry.
+problem_and_value:
+  surface_problem: Responders lose the first minute reconstructing context from alerts, dashboards, chat history,
+    and remembered postmortems.
+  hidden_engineering_problem: Build an uncertainty-aware decision-support pipeline that combines live symptoms, organization-scoped
+    incident memory, a public reference corpus, deterministic safety constraints, model output, fallback behavior,
+    provenance, and measurable outcomes.
+  loss_model:
+  - wrong_first_diagnostic_branch
+  - repeated_failed_checks
+  - context_reconstruction_under_pressure
+  - premature_anchoring
+  - unjustified_confidence
+  - unclear_abort_conditions
+  - less_reusable_post_incident_learning
+  promised_output:
+    suggested_branch: single highest-leverage first diagnostic hypothesis
+    supporting_signals: evidence supporting the branch
+    contradicting_signals: evidence suggesting the branch may be wrong
+    assumptions: conditions required for correctness
+    priority_checks: ordered falsifiable checks
+    abort_branch_if: observable stop and pivot conditions
+    memory_incidents_used: prior evidence used
+    loss_prevention_reason: costly wrong action the branch is intended to prevent
+    confidence: bounded confidence score
+    metrics_to_record: outcomes needed to validate or reject the recommendation
+  proof_metric: first_action_success_rate plus time_to_resolution_minutes
+  explicit_non_goals:
+  - autonomous_incident_remediation
+  - guaranteed_root_cause_analysis
+  - replacement_for_observability_platforms
+  - production_change_execution
+  - claiming_org_memory_when_no_memory_match_exists
+  - treating_heuristic_fallback_as_model_reasoning
+  - mass_outreach_or_automated_social_actions
+  cold_start_strategy:
+  - label absence of organization memory
+  - cap confidence
+  - attempt match against TraceCrumb reference corpus
+  - fall back to a clearly labeled generic safe-start checklist
+product_surfaces:
+  public_landing:
+    status: implemented
+    entry_condition: default route
+    features:
+    - problem_solution_and_proof_framing
+    - intentional_transition_to_auth
+    - no_signup_demo_link
+    - theme_toggle
+    - newsletter_signup
+    - contact_link
+    - share_action
+  public_demo:
+    status: implemented
+    route: ?demo=1&source_channel=<channel>
+    behavior: worked sample only; no live AI call
+    scenario: GitHub October 21 2018 MySQL incident
+    features:
+    - worked_first_branch
+    - supporting_and_contradicting_signals
+    - priority_checks
+    - loss_prevention_reason
+    - outcome_feedback
+    - JSON_export
+    - share_action
+    - newsletter_followup
+  public_contact:
+    status: implemented
+    route: ?contact=1
+    storage: public.contact_messages
+    fallback: prefilled mailto to leadingproblemsolver@gmail.com
+  authentication:
+    status: implemented
+    provider: Supabase Auth email/password
+    flow: landing -> intentional auth -> protected app
+  protected_first60_app:
+    status: implemented
+    active_branch_condition: BRANCH.id equals first60
+    features:
+    - incident_capture
+    - organization_scoped_history
+    - lexical_similar_incident_matching
+    - AI_edge_function_invocation
+    - recommendation_persistence
+    - outcome_capture
+    - intelligence_graph_update
+    - incident_packet_JSON_export
+    - graph_visualization_and_export
+  latent_branch_interfaces:
+    status: implemented_but_inactive_in_this_package
+    branches:
+    - resume
+    - handoff
+    - continuity
+    activation_constraint: The current package and branchConfig identify first60; alternate branch UIs and edge prompts
+      exist in shared code but are not the active product surface.
+system_architecture:
+  architecture_style: react_static_frontend_plus_supabase_backend
+  frontend:
+    framework: React
+    build_tool: Vite
+    language: JavaScript JSX
+    deployment_artifact: dist/
+    current_dist_committed: true
+  backend:
+    platform: Supabase
+    services:
+    - Postgres
+    - Row Level Security
+    - Email Password Auth
+    - Edge Functions
+  authoritative_state_boundary: Supabase stores incidents, raw evidence, recommendations, outcomes, graphs, decision
+    packets, and metric-related records.
+  ai_boundary: OpenAI or Gemini generate structured recommendations; model output is not intended to be the durable
+    source of truth without persistence and labeling.
+  current_live_first60_path:
+  - public_or_authenticated_user_input
+  - client_fingerprint_generation
+  - client_lookup_of_recent_org_incidents
+  - optional_graph_subgraph_retrieval
+  - Supabase_Edge_Function_invoke
+  - reference_corpus_match_attempt
+  - OpenAI_then_Gemini_provider_attempt
+  - heuristic_fallback_if_no_provider_succeeds
+  - incident_recommendation_persistence
+  - incident_ai_summary_update
+  - org_graph_incident_and_decision_nodes
+  - user_outcome_capture
+  - org_graph_outcome_and_pattern_update
+  important_integration_truths:
+  - component: deterministic_coordinator
+    status: implemented_not_wired
+    detail: src/lib/coordinator.js defines and tests R01-R10, but the live First60 submit path does not import or
+      execute evaluateRules.
+  - component: decision_packet_builder
+    status: implemented_not_wired
+    detail: src/lib/decisionPacket.js compiles organizational context, constraints, historical evidence, and 12 if/then
+      branches, but App.jsx does not call it and decision_packets are not written in the active request path.
+  - component: decision_packet_database_helpers
+    status: implemented_not_wired
+    detail: saveDecisionPacket and updateDecisionPacketResponse exist in graphService.js but are not called by App.jsx.
+  - component: reference_incident_corpus
+    status: partially_implemented
+    detail: The table, GIN index, RPC matcher, and edge lookup exist. seed_reference_incidents.sql contains one placeholder
+      row template, not the stated 26 real incidents.
+  module_map:
+  - path: src/App.jsx
+    responsibility: routing, public surfaces, auth, First60 workflow, persistence, outcomes, telemetry
+    status: implemented
+  - path: src/branchConfig.js
+    responsibility: branch-specific product positioning and distribution copy
+    status: implemented
+  - path: src/lib/supabaseClient.js
+    responsibility: browser-safe Supabase client and edge function name
+    status: implemented
+  - path: src/lib/graphService.js
+    responsibility: graph CRUD, indexing, retrieval, memory context, pattern inference, persistence
+    status: implemented
+  - path: src/lib/coordinator.js
+    responsibility: deterministic rule engine and confidence constraints
+    status: implemented_not_wired
+  - path: src/lib/decisionPacket.js
+    responsibility: structured AI decision packet compilation
+    status: implemented_not_wired
+  - path: src/GraphView.jsx
+    responsibility: interactive SVG graph, filters, detail inspection, animation, JSON export
+    status: implemented
+  - path: supabase/functions/ai-orchestrator/index.ts
+    responsibility: reference matching, provider routing, timeout, JSON extraction, heuristic fallback
+    status: implemented
+ai_orchestration:
+  edge_function: ai-orchestrator
+  runtime: Supabase Edge Functions / Deno
+  supported_branches:
+  - first60
+  - resume
+  - handoff
+  - continuity
+  - shared
+  provider_order:
+  - branch_specific_OpenAI_key
+  - branch_specific_Gemini_key
+  - global_OpenAI_key
+  - global_Gemini_key
+  - heuristic_fallback
+  provider_execution_order:
+  - OpenAI
+  - Gemini
+  default_models:
+    openai: gpt-4o-mini
+    gemini: gemini-1.5-flash
+  request_controls:
+    HTTP_methods:
+    - POST
+    - OPTIONS
+    maximum_body_bytes: 16384
+    provider_timeout_ms: 9000
+    reference_corpus_timeout_ms: 4000
+    allowed_origin: ALLOWED_ORIGIN environment variable or wildcard
+  structured_output:
+    OpenAI: JSON object response format
+    Gemini: application/json response MIME type
+    extraction_fallback: strip code fences, parse complete JSON, parse first-to-last braces, or return summary plus
+      confidence 0.35
+  first60_fingerprint:
+    client_limit: 18
+    edge_limit: 12
+    method: lowercase tokenization, punctuation removal, minimum token length, deduplication
+    embedding_usage: false
+  heuristic_modes:
+  - condition: reference matches exist but providers fail or are absent
+    behavior: use top matched correct_first_branch and corpus-grounded priority checks
+  - condition: no reference match and no provider result
+    behavior: generic safe-start branch with confidence 0.35
+  secret_boundary:
+    frontend_secrets_allowed:
+    - VITE_SUPABASE_URL
+    - VITE_SUPABASE_ANON_KEY
+    - VITE_AI_FUNCTION_NAME
+    server_only_secrets:
+    - TRACECRUMB_FIRST60_OPENAI_API_KEY
+    - TRACECRUMB_FIRST60_GEMINI_API_KEY
+    - TRACECRUMB_RESUME_OPENAI_API_KEY
+    - TRACECRUMB_RESUME_GEMINI_API_KEY
+    - TRACECRUMB_HANDOFF_OPENAI_API_KEY
+    - TRACECRUMB_HANDOFF_GEMINI_API_KEY
+    - TRACECRUMB_CONTINUITY_OPENAI_API_KEY
+    - TRACECRUMB_CONTINUITY_GEMINI_API_KEY
+    - OPENAI_API_KEY
+    - GEMINI_API_KEY
+    - SUPABASE_SERVICE_ROLE_KEY
+deterministic_rule_engine:
+  status: implemented_not_wired
+  path: src/lib/coordinator.js
+  rule_count: 10
+  rules:
+  - id: R01
+    name: severity_escalation
+    intent: critical plus at least two prior failed branches should escalate
+  - id: R02
+    name: cold_start_label
+    intent: annotate cold start and cap confidence at 0.6
+  - id: R03
+    name: known_risk_warning
+    intent: surface a known service risk
+  - id: R04
+    name: confidence_floor
+    intent: warn below confidence 0.4
+  - id: R05
+    name: duplicate_branch_guard
+    intent: warn when repeating a previously failed branch
+  - id: R06
+    name: missing_priority_checks
+    intent: warn when no priority checks are returned
+  - id: R07
+    name: heuristic_fallback_label
+    intent: annotate heuristic output and cap confidence at 0.5
+  - id: R08
+    name: abort_signals_present
+    intent: surface explicit abort conditions
+  - id: R09
+    name: successful_resolution_match
+    intent: elevate a prior successful resolution
+  - id: R10
+    name: loss_prevention_required
+    intent: require a loss-prevention reason for critical incidents
+  known_defects:
+  - id: coordinator_escalation_aggregation
+    status: known_defect
+    detail: R01 returns action ESCALATE, but evaluateRules aggregates only BLOCK and WARN. buildConstraints checks
+      for an ESCALATE annotation that R01 does not emit. Therefore escalation_required is not reliably propagated.
+    required_fix: Treat ESCALATE as a first-class aggregate action and set an explicit escalation annotation or flag.
+  - id: post_model_rule_evaluation_missing
+    status: known_defect
+    detail: Rules that inspect proposed output are not applied after the live model response because the coordinator
+      is not in the active request path.
+    required_fix: Build the decision packet before provider invocation and evaluate the returned proposal before display/persistence.
+decision_packet:
+  status: implemented_not_wired
+  version: v1
+  sections:
+  - meta
+  - current_state
+  - organisational_context
+  - historical_evidence
+  - active_constraints
+  - open_risks
+  - prior_failed_actions
+  - prior_successful_actions
+  - confidence_levels
+  - required_output_schema
+  - if_then_branches
+  if_then_branch_count: 12
+  subgraph_limit_default: 5
+  persistence_table: public.decision_packets
+  integration_gap: The active App.jsx workflow passes graph memory as decision_context directly to the edge function
+    rather than persisting and sending the compiled decision packet.
+intelligence_graph:
+  status: implemented
+  storage_model: JSONB graph blobs with org graph plus user overlay
+  tables:
+  - public.org_intelligence_graph
+  - public.user_intelligence_graph
+  graph_version: '1.0'
+  node_types:
+  - incident
+  - decision
+  - outcome
+  edge_types_observed:
+  - attempted
+  - failed
+  - resolved_by
+  indexes_in_graph_blob:
+  - by_service
+  - by_type
+  - by_outcome
+  retrieval_scoring:
+    fingerprint_Jaccard_weight: 0.6
+    same_service_weight: 0.3
+    same_severity_weight: 0.1
+    maximum_incidents: 5
+  pattern_inference:
+  - known_risks_from_at_least_two_failed_first_branch_outcomes_per_service
+  - successful_resolutions_from_resolved_by_edges
+  - unresolved_incidents_without_recorded_outcome
+  merge_behavior: org and user nodes/edges merge, then indexes rebuild
+  visualization:
+    status: implemented
+    format: SVG
+    features:
+    - node_filtering
+    - detail_inspection
+    - new_node_animation
+    - reduced_motion_support
+    - JSON_export
+  deployment_prerequisite: supabase/migrations/002_intelligence_graph.sql must be applied; the base schema.sql does
+    not create graph or decision_packet tables.
+data_model:
+  database: Supabase Postgres
+  base_schema_file: supabase/schema.sql
+  migrations:
+  - supabase/migrations/002_intelligence_graph.sql
+  - supabase/migrations/20260706_contact_messages.sql
+  tables:
+    identity_and_tenancy:
+    - profiles
+    - orgs
+    - org_members
+    - services
+    first60_incident_memory:
+    - incidents
+    - incident_timeline_events
+    - incident_recommendations
+    - recommendation_outcomes
+    - root_causes
+    - resolutions
+    resume_branch:
+    - work_blocks
+    - context_fragments
+    - resume_bundles
+    - restoration_events
+    handoff_branch:
+    - handoff_packets
+    - handoff_outcomes
+    continuity_branch:
+    - coordination_artifacts
+    - eci_snapshots
+    event_and_ai_lineage:
+    - source_events
+    - canonical_events
+    - ai_requests
+    distribution_and_conversion:
+    - distribution_events
+    - newsletter_signups
+    - contact_messages
+    cold_start_reference_memory:
+    - reference_incidents
+    intelligence_graph_and_packets:
+    - org_intelligence_graph
+    - user_intelligence_graph
+    - decision_packets
+  table_count: 28
+  reference_match_rpc:
+    name: public.match_reference_incidents
+    algorithm: fingerprint array overlap ranked by overlap_count
+    maximum_default_matches: 3
+    index: GIN on reference_incidents.fingerprint
+  current_reference_seed_truth:
+    status: planned
+    expected_rows: 26
+    actual_repository_seed: one placeholder template row
+    consequence: Cold-start corpus grounding will not work as claimed until real labeled incidents replace the template.
+security_privacy_and_access:
+  authentication: Supabase Auth email/password
+  tenant_model: organization membership
+  authorization: Postgres Row Level Security
+  RLS_enabled_for:
+  - profiles
+  - orgs
+  - org_members
+  - services
+  - incidents
+  - incident_timeline_events
+  - incident_recommendations
+  - recommendation_outcomes
+  - root_causes
+  - resolutions
+  - work_blocks
+  - context_fragments
+  - resume_bundles
+  - restoration_events
+  - handoff_packets
+  - handoff_outcomes
+  - coordination_artifacts
+  - eci_snapshots
+  - source_events
+  - canonical_events
+  - ai_requests
+  - distribution_events
+  - newsletter_signups
+  - contact_messages
+  - reference_incidents
+  - org_intelligence_graph
+  - user_intelligence_graph
+  - decision_packets
+  public_insert_only_surfaces:
+  - distribution_events
+  - newsletter_signups
+  - contact_messages
+  public_readable_surface:
+  - reference_incidents
+  share_privacy_boundary: Share actions use only public app/demo URLs and generic product text; private incident input
+    is included only in explicit local JSON exports.
+  implemented_controls:
+  - no server_side_AI_keys_in_frontend
+  - RLS_policies
+  - organization_membership_helper
+  - body_size_limit_on_edge_function
+  - provider_timeouts
+  - gitleaks_configuration
+  - husky_precommit_hook
+  - browser_safe_Supabase_fallback_values
+  risks_and_gaps:
+  - risk: wildcard_CORS_default
+    status: documented
+    detail: ALLOWED_ORIGIN defaults to wildcard if unset.
+  - risk: anonymous_insert_abuse
+    status: planned
+    detail: Newsletter, contact, and distribution tables allow anonymous inserts; rate limiting, bot controls, and
+      abuse monitoring are not present.
+  - risk: incident_export_sensitivity
+    status: documented
+    detail: Explicit JSON exports may contain private incident details and require user handling guidance.
+  - risk: graph_blob_concurrency
+    status: planned
+    detail: Org graph updates replace one JSONB blob without an optimistic version check in application code, creating
+      potential lost updates with concurrent responders.
+observability_evaluation_and_metrics:
+  distribution_events:
+  - demo_loaded
+  - first_input
+  - first_output
+  - outcome_tagged
+  - newsletter_signup
+  - contact_submitted
+  - share_clicked
+  recommendation_outcome_labels:
+  - successful
+  - partial
+  - failed
+  - unknown
+  primary_product_metrics:
+  - first_action_success_rate
+  - time_to_resolution_minutes
+  - recommendation_adoption_rate
+  - branch_usefulness_distribution
+  - cold_start_rate
+  - provider_fallback_rate
+  - first_output_latency_ms
+  model_and_retrieval_metrics:
+  - reference_match_count
+  - org_memory_match_count
+  - recommendation_confidence
+  - repeated_failed_branch_rate
+  - abort_condition_trigger_rate
+  - provider_success_rate
+  distribution_metrics:
+  - demo_loads_by_source_channel
+  - first_inputs_by_source_channel
+  - first_outputs_by_source_channel
+  - outcome_tags_by_source_channel
+  - newsletter_conversion
+  - contact_conversion
+  current_measurement_limitations:
+  - time_to_resolution is listed in generated metrics but is not fully captured by the visible First60 outcome form
+  - first_action_taken is not captured as a structured field in the current UI
+  - no production dashboard or alerting configuration exists
+  - no calibrated offline recommendation benchmark exists
+  evaluation_design:
+    baseline: engineer begins with normal observability and remembered incident context
+    comparison: engineer receives TraceCrumb first branch with provenance and stop conditions
+    required_outcomes:
+    - correct_first_branch
+    - minutes_to_first_falsifiable_check
+    - minutes_to_resolution
+    - unnecessary_checks_count
+    - recommendation_adopted
+    - recommendation_usefulness
+    falsification_condition: If recommendations do not improve first-action correctness or reduce unnecessary early
+      investigation without increasing unsafe anchoring, the product thesis must be narrowed or rejected.
+    status: documented
+testing_and_validation:
+  repository_tests:
+    static_ship_suite:
+      command: npm test
+      status: passed
+      checks_passed: 24
+      coverage:
+      - required_files
+      - branch_identity
+      - demo_gate
+      - source_channel_capture
+      - outcome_telemetry
+      - distribution_schema_and_policy
+      - Supabase_safe_fallback
+      - absence_of_client_AI_secrets
+      - contact
+      - newsletter
+      - JSON_export
+      - share
+      - graph_animation
+      - graph_export
+    graph_and_rule_suite:
+      command: node scripts/test-graph.mjs
+      status: passed
+      assertions_passed: 45
+      coverage:
+      - graph_CRUD
+      - edge_deduplication
+      - incident_decision_outcome_graph
+      - subgraph_retrieval
+      - memory_context
+      - graph_merge
+      - cold_start_rule
+      - critical_escalation_rule_execution
+      - constraint_shape
+      - decision_packet_structure
+    fresh_build:
+      command: npm run build
+      status: not_reproduced_in_current_sandbox
+      reason: The extracted archive did not contain node_modules. npm ci did not complete within the available execution
+        window, so Vite was unavailable. A committed dist/ artifact is present.
+      interpretation: Do not represent the current inspection as an independently reproduced fresh build.
+  dependency_versions_from_lockfile:
+    react: 19.2.7
+    react_dom: 19.2.7
+    vite: 8.1.0
+    vite_react_plugin: 6.0.3
+    supabase_js_frontend: 2.108.2
+    supabase_js_edge_import: 2.45.4
+    husky: 9.1.7
+    gitleaks_npm_package: 1.0.0
+  reproducibility_risks:
+  - package.json uses latest for core dependencies while the lockfile pins concrete versions
+  - both package-lock.json and pnpm-lock.yaml are committed
+  - README deployment steps do not clearly require the intelligence graph migration
+  - reference corpus documentation states 26 incidents while the seed remains a placeholder
+deployment_and_operations:
+  local_setup:
+  - npm install
+  - copy .env.example to .env.local
+  - set VITE_SUPABASE_URL
+  - set VITE_SUPABASE_ANON_KEY
+  - optionally set VITE_AI_FUNCTION_NAME
+  - npm run dev
+  required_supabase_steps:
+  - create Supabase project
+  - apply supabase/schema.sql
+  - apply supabase/migrations/002_intelligence_graph.sql
+  - apply contact migration only if not already covered by schema version
+  - replace and load the reference incident seed template with real labeled data
+  - enable email/password authentication
+  - deploy ai-orchestrator edge function
+  - set provider secrets
+  - set ALLOWED_ORIGIN
+  static_hosting:
+    supported_targets:
+    - Netlify
+    - Vercel
+    - other_static_hosts
+    publish_directory: dist/
+    do_not_publish:
+    - repository_root
+    - source_app_directory
+  current_deployment_truth:
+    Supabase_project_created: false
+    schema_live_verified: false
+    reference_corpus_loaded: false
+    edge_function_live_verified: false
+    end_to_end_live_tested: false
+    payment_link_wired: false
+    status_source: TODO.md
+  operational_gaps:
+  - no production SLOs
+  - no application telemetry dashboard
+  - no database backup and restore runbook
+  - no schema migration automation
+  - no edge function deployment CI
+  - no provider budget or rate limit controls
+  - no concurrent graph update protection
+repository_structure:
+  root_files:
+  - README.md
+  - DEPLOY.md
+  - RELEASE_PATCH.md
+  - TODO.md
+  - package.json
+  - package-lock.json
+  - pnpm-lock.yaml
+  - vite.config.js
+  source:
+  - src/App.jsx
+  - src/GraphView.jsx
+  - src/branchConfig.js
+  - src/lib/coordinator.js
+  - src/lib/decisionPacket.js
+  - src/lib/graphService.js
+  - src/lib/supabaseClient.js
+  - src/main.jsx
+  - src/styles.css
+  backend:
+  - supabase/schema.sql
+  - supabase/seed_reference_incidents.sql
+  - supabase/migrations/002_intelligence_graph.sql
+  - supabase/migrations/20260706_contact_messages.sql
+  - supabase/functions/ai-orchestrator/index.ts
+  quality:
+  - scripts/static-ship-tests.mjs
+  - scripts/test-graph.mjs
+  - .gitleaks.toml
+  - .husky/pre-commit
+  build_artifact:
+  - dist/index.html
+  - dist/assets/
+  recommended_employer_read_order:
+  - tracecrumb-first60.project.yaml
+  - README.md
+  - src/App.jsx
+  - supabase/functions/ai-orchestrator/index.ts
+  - src/lib/graphService.js
+  - src/lib/coordinator.js
+  - src/lib/decisionPacket.js
+  - supabase/schema.sql
+  - supabase/migrations/002_intelligence_graph.sql
+  - scripts/test-graph.mjs
+  - TODO.md
+  recommended_github_topics:
+  - sre
+  - incident-response
+  - developer-tools
+  - decision-support
+  - organizational-memory
+  - supabase
+  - react
+  - human-in-the-loop
+  - reliability-engineering
+implementation_truth_map:
+- capability: public landing and no-signup demo
+  status: implemented
+- capability: email/password auth and protected app
+  status: implemented
+- capability: incident capture and recommendation persistence
+  status: implemented
+- capability: OpenAI then Gemini provider fallback
+  status: implemented
+- capability: clearly labeled heuristic fallback
+  status: implemented
+- capability: recommendation provenance and cold-start labeling
+  status: implemented
+- capability: organization and user intelligence graph
+  status: implemented
+- capability: graph visualization and JSON export
+  status: implemented
+- capability: recommendation outcome capture
+  status: implemented
+- capability: distribution, newsletter, contact, and share surfaces
+  status: implemented
+- capability: reference corpus schema and overlap matcher
+  status: implemented
+- capability: real 26-incident reference corpus
+  status: planned
+- capability: deterministic coordinator R01-R10
+  status: implemented_not_wired
+- capability: structured decision packet compiler
+  status: implemented_not_wired
+- capability: decision packet persistence in live path
+  status: implemented_not_wired
+- capability: post-model deterministic approval/warning/blocking
+  status: planned
+- capability: live Supabase deployment
+  status: planned
+- capability: live edge function verification
+  status: planned
+- capability: payment path
+  status: planned
+- capability: production observability and SLOs
+  status: planned
+evolution_roadmap:
+  immediate_correctness:
+    priority: 1
+    objective: Make documented authority boundaries true in the live request path.
+    work:
+    - fix R01 escalation aggregation
+    - wire buildDecisionPacket before AI invocation
+    - persist decision packet before provider call
+    - evaluate model proposal after response
+    - cap or reject output according to deterministic constraints
+    - persist rule evaluation and final decision
+    exit_gate: Every displayed recommendation has a persisted packet, pre-call constraints, post-call rule evaluation,
+      and explicit final decision.
+  cold_start_proof:
+    priority: 2
+    objective: Replace placeholder reference data with the actual labeled corpus.
+    work:
+    - load 26 real incidents
+    - validate fingerprint overlap
+    - measure top_1 and top_3 match usefulness
+    - publish corpus provenance and taxonomy
+    - remove unsupported corpus claims if data cannot be supplied
+    exit_gate: The seed contains 26 non-placeholder incidents and the matcher is evaluated.
+  deployment_readiness:
+    priority: 3
+    objective: Make the committed local MVP reproducibly live.
+    work:
+    - apply base schema and graph migration
+    - deploy edge function
+    - set CORS and provider secrets
+    - run live landing-auth-app flow
+    - run live demo telemetry and outcome capture
+    - verify RLS with anon and multi-user tests
+    exit_gate: A fresh environment passes a documented end-to-end deployment test.
+  measurement:
+    priority: 4
+    objective: Test the first-branch thesis rather than optimize feature volume.
+    work:
+    - capture first_action_taken
+    - capture time_to_first_check
+    - capture time_to_resolution
+    - capture branch_aborted and reason
+    - compare recommendations with responder judgment
+    - measure unsafe anchoring and override rate
+    exit_gate: At least 20 real or replayed incidents have complete outcome data.
+  production_hardening:
+    priority: 5
+    objective: Operate safely with concurrent teams.
+    work:
+    - optimistic graph version checks
+    - migration automation
+    - backup and restore
+    - rate limits and abuse controls
+    - provider budgets and circuit breakers
+    - structured logs, traces, dashboards, and SLOs
+    - retention and deletion controls
+    exit_gate: Failure, concurrency, recovery, cost, and access behavior are reproducible.
+portfolio_and_employer_signal:
+  portfolio_positioning: An evidence-aware incident decision-support MVP that combines multi-tenant operational memory,
+    structured AI output, deterministic safety design, heuristic degradation, graph retrieval, RLS, distribution telemetry,
+    and explicit product validation.
+  strongest_current_signals:
+  - end_to_end_product_ownership
+  - AI_provider_and_fallback_design
+  - organizational_state_modeling
+  - graph_retrieval_and_pattern_inference
+  - multi_tenant_RLS_design
+  - human_in_the_loop_safety
+  - cold_start_and_provenance_awareness
+  - product_validation_instrumentation
+  - tests_for_graph_and_decision_packet_logic
+  most_important_maturity_signal: The repository explicitly distinguishes model output, organization memory, public
+    reference memory, and heuristic fallback rather than presenting every recommendation as equally grounded.
+  current_claims_employers_can_verify:
+  - React and Supabase MVP source
+  - auth-gated flow and public demo
+  - provider fallback implementation
+  - reference matching schema and RPC
+  - graph CRUD, retrieval, merge, and pattern inference
+  - rule engine and decision packet code
+  - RLS policies
+  - 24 passing static ship checks
+  - 45 passing graph and rule assertions
+  claims_not_yet_safe:
+  - production deployed
+  - 26 real reference incidents loaded
+  - coordinator controls live recommendations
+  - decision packets are persisted for live calls
+  - reduced MTTR
+  - improved first-action success in real teams
+  - production-grade concurrency and observability
+  hidden_competencies:
+  - system_boundary_reasoning
+  - state_and_provenance_design
+  - reliability_and_degraded_mode_thinking
+  - security_and_tenancy
+  - evaluation_design
+  - developer_experience
+  - product_and_distribution_integration
+  - tradeoff_reasoning
+  employer_review_questions:
+  - Why is the coordinator not yet in the live path, and how should it be integrated?
+  - How should concurrent writes to one organization graph be protected?
+  - What evidence would justify replacing lexical overlap with embeddings?
+  - How are organization memory and public reference memory distinguished in the UI and packet?
+  - What outcome data is required to establish first-action improvement?
+  - How would provider failure, cost, and rate limits be operated?
+  resume_bullet_templates:
+  - Built a Supabase-backed incident decision-support MVP that combines organization-scoped incident memory, reference-corpus
+    matching, multi-provider AI routing, labeled heuristic fallback, recommendation outcomes, and an interactive intelligence
+    graph.
+  - Designed and tested a deterministic 10-rule safety coordinator and structured decision-packet compiler for provenance,
+    confidence caps, failed-branch avoidance, and abort conditions; identified and documented the remaining live-path
+    integration boundary.
+  - Implemented multi-tenant Postgres/RLS schemas across incident, recommendation, outcome, graph, conversion, and
+    AI-lineage data with public demo telemetry and privacy-bounded exports.
+final_quality_gates:
+  reality:
+  - Does a responder confirm the first branch would have changed their initial action?
+  - Does the recommendation prevent a specific repeated wrong branch?
+  - Does the system retain the outcome for future incidents?
+  engineering:
+  - Is every displayed recommendation traceable to live evidence, org memory, reference memory, or fallback?
+  - Are deterministic constraints actually applied after provider output?
+  - Can concurrent updates preserve graph state without loss?
+  evaluation:
+  - Is first-action correctness measured against a baseline?
+  - Are false confidence and unsafe anchoring measured?
+  - Can reference matching be reproduced from a published labeled corpus?
+  deployment:
+  - Can a clean environment apply every migration and deploy the edge function?
+  - Do RLS tests prove tenant isolation?
+  - Are provider failures and empty corpus conditions visibly degraded?
+  kill_or_narrow_rule: Do not expand into a broader incident platform unless repeated real evidence shows that first-branch
+    guidance improves action quality or materially reduces early investigation waste.

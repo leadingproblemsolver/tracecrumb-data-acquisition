@@ -1,0 +1,12 @@
+services:
+  acquisition:
+    build: .
+    image: tracecrumb-data-acquisition:1.0.0
+    env_file:
+      - .env
+    volumes:
+      - acquisition-data:/app/var
+    command: ["--root", "/app", "doctor"]
+
+volumes:
+  acquisition-data:

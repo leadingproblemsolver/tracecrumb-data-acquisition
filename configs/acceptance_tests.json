@@ -1,0 +1,77 @@
+{
+  "version": "1.0.0",
+  "minimum_body_chars": 120,
+  "pilot_full_scale_threshold": 0.7,
+  "tests": [
+    {
+      "id": "AT-001",
+      "name": "known_category",
+      "requirement": "source.category is one of the supported acquisition categories"
+    },
+    {
+      "id": "AT-002",
+      "name": "known_platform",
+      "requirement": "platform can be derived from a canonical URL"
+    },
+    {
+      "id": "AT-003",
+      "name": "canonical_url_present",
+      "requirement": "canonical source URL is present"
+    },
+    {
+      "id": "AT-004",
+      "name": "canonical_url_valid",
+      "requirement": "canonical URL uses HTTP or HTTPS"
+    },
+    {
+      "id": "AT-005",
+      "name": "primary_content_present",
+      "requirement": "full primary body, transcript, review, or README is present"
+    },
+    {
+      "id": "AT-006",
+      "name": "content_substantive",
+      "requirement": "primary content meets the minimum character threshold"
+    },
+    {
+      "id": "AT-007",
+      "name": "timestamp_present",
+      "requirement": "published or created timestamp is present"
+    },
+    {
+      "id": "AT-008",
+      "name": "timestamp_parseable",
+      "requirement": "timestamp is ISO-8601 parseable"
+    },
+    {
+      "id": "AT-009",
+      "name": "identity_present",
+      "requirement": "title or author/creator identity is present"
+    },
+    {
+      "id": "AT-010",
+      "name": "provenance_complete",
+      "requirement": "actor, query, batch, and run identifiers are present"
+    },
+    {
+      "id": "AT-011",
+      "name": "not_access_blocked",
+      "requirement": "content is not a login, CAPTCHA, or access-denied page"
+    },
+    {
+      "id": "AT-012",
+      "name": "not_duplicate",
+      "requirement": "canonical URL and record identity are unique within the batch"
+    },
+    {
+      "id": "AT-013",
+      "name": "relevant",
+      "requirement": "title or content contains at least one configured TraceCrumb relevance term"
+    },
+    {
+      "id": "AT-014",
+      "name": "source_specific_complete",
+      "requirement": "category-specific evidence requirements are satisfied"
+    }
+  ]
+}

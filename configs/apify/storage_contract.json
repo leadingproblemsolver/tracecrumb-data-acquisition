@@ -1,0 +1,27 @@
+{
+  "storage_root": "tracecrumb-first-60",
+  "paths": {
+    "manifests": "00_manifests/{category}/{batch_id}.json",
+    "actor_inputs": "01_actor_inputs/{category}/{actor_id_slug}/{batch_id}.json",
+    "raw": "02_raw/{category}/{actor_id_slug}/{run_id}/items.jsonl",
+    "discovered_urls": "03_discovered_urls/{category}/{batch_id}.jsonl",
+    "enriched": "04_enriched/{category}/{batch_id}.jsonl",
+    "normalized": "05_normalized/{category}/{batch_id}.jsonl",
+    "accepted": "06_accepted/{category}/{batch_id}.jsonl",
+    "rejected": "07_rejected/{category}/{batch_id}.jsonl",
+    "duplicates": "08_duplicates/{category}/{batch_id}.jsonl",
+    "reports": "09_reports/{category}/{batch_id}.json"
+  },
+  "narrowing_keys": [
+    "source.category",
+    "source.platform",
+    "source.query",
+    "source.actor_id",
+    "source.search_batch_id",
+    "source.canonical_url",
+    "collection_quality.access_status",
+    "collection_quality.content_completeness",
+    "collection_quality.relevance_basis",
+    "acceptance_tests.failed_test_ids"
+  ]
+}

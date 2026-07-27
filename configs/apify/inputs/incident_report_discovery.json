@@ -1,0 +1,11 @@
+{
+  "queries": "\"incident postmortem\" \"initial hypothesis\" after:2020-12-31",
+  "resultsPerPage": 10,
+  "maxPagesPerQuery": 1,
+  "languageCode": "en",
+  "countryCode": "us",
+  "mobileResults": false,
+  "includeUnfilteredResults": false,
+  "saveHtml": false,
+  "saveHtmlToKeyValueStore": false
+}

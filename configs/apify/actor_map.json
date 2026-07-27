@@ -1,0 +1,154 @@
+{
+  "version": "tracecrumb-apify-actor-map-v2",
+  "selection_date": "2026-07-26",
+  "categories": [
+    {
+      "category": "linkedin_post",
+      "target": 300,
+      "raw_target": 450,
+      "primary_actor": "apimaestro/linkedin-posts-search-scraper-no-cookies",
+      "backup_actor": "curious_coder/linkedin-post-search-scraper",
+      "enrichment_actor": "pratikdani/linkedin-posts-scraper",
+      "execution_pattern": "keyword discovery -> exact post URL enrichment only when discovery output is incomplete",
+      "pilot_size": 10,
+      "hard_stop": [
+        "full text absent",
+        "canonical URL absent",
+        "timestamp rate < 95%",
+        "login/cookies unexpectedly required"
+      ],
+      "default_actor_role": "primary",
+      "pilot_input": "linkedin_pilot.json"
+    },
+    {
+      "category": "reddit_thread",
+      "target": 200,
+      "raw_target": 300,
+      "primary_actor": "trudax/reddit-scraper",
+      "backup_actor": "labrat011/reddit-scraper",
+      "enrichment_actor": "harshmaur/reddit-comments-scraper",
+      "execution_pattern": "keyword/subreddit discovery -> thread URL comment enrichment when nested comments are incomplete",
+      "pilot_size": 10,
+      "hard_stop": [
+        "root body absent",
+        "canonical URL absent",
+        "timestamp rate < 95%"
+      ],
+      "default_actor_role": "primary",
+      "pilot_input": "reddit_pilot.json"
+    },
+    {
+      "category": "github_issue",
+      "target": 100,
+      "raw_target": 160,
+      "primary_actor": "glassventures/github-issues-scraper",
+      "backup_actor": "fetch_cat/github-issues-pull-requests-scraper",
+      "discussion_actor": "automation-lab/github-discussions-scraper",
+      "repository_actor": "fascinating_lentil/github-repos-users-issues-scraper",
+      "execution_pattern": "GitHub-native issue search -> repository/discussion enrichment",
+      "pilot_size": 10,
+      "hard_stop": [
+        "body absent",
+        "repo metadata absent",
+        "created_at absent"
+      ],
+      "default_actor_role": "primary",
+      "pilot_input": "github_issues_pilot.json"
+    },
+    {
+      "category": "feature_request",
+      "target": 50,
+      "raw_target": 90,
+      "discovery_actor": "apify/google-search-scraper",
+      "extraction_actor": "apify/website-content-crawler",
+      "github_actor": "glassventures/github-issues-scraper",
+      "execution_pattern": "SERP discovery -> canonical URL allowlist -> single-page extraction",
+      "pilot_size": 10,
+      "hard_stop": [
+        "request not explicit",
+        "only SERP snippet available",
+        "product not identifiable"
+      ],
+      "default_actor_role": "discovery",
+      "pilot_input": "feature_request_discovery.json"
+    },
+    {
+      "category": "product_review",
+      "target": 30,
+      "raw_target": 60,
+      "primary_actor": "reviewly/g2-reviews-scraper",
+      "backup_actor": "factden/g2-reviews-scraper",
+      "discovery_actor": "apify/google-search-scraper",
+      "extraction_actor": "apify/website-content-crawler",
+      "execution_pattern": "source-specific review scraper -> generic extraction only for public canonical review pages",
+      "pilot_size": 10,
+      "hard_stop": [
+        "individual review body absent",
+        "stable URL or identifier absent"
+      ],
+      "default_actor_role": "primary",
+      "input_template": "g2_reviews.template.json"
+    },
+    {
+      "category": "incident_report",
+      "target": 20,
+      "raw_target": 35,
+      "discovery_actor": "apify/google-search-scraper",
+      "extraction_actor": "apify/website-content-crawler",
+      "execution_pattern": "SERP discovery -> primary-source domain filter -> full-page markdown extraction",
+      "pilot_size": 10,
+      "hard_stop": [
+        "not primary source",
+        "substantive timeline/analysis absent"
+      ],
+      "default_actor_role": "discovery",
+      "pilot_input": "incident_report_discovery.json"
+    },
+    {
+      "category": "architecture_article",
+      "target": 20,
+      "raw_target": 35,
+      "discovery_actor": "apify/google-search-scraper",
+      "extraction_actor": "apify/website-content-crawler",
+      "execution_pattern": "SERP discovery -> first-party/attributed source filter -> full-page extraction",
+      "pilot_size": 10,
+      "hard_stop": [
+        "promotional landing page",
+        "substantive engineering content absent"
+      ],
+      "default_actor_role": "discovery",
+      "pilot_input": "architecture_article_discovery.json"
+    },
+    {
+      "category": "technical_talk",
+      "target": 10,
+      "raw_target": 20,
+      "discovery_actor": "streamers/youtube-scraper",
+      "backup_discovery_actor": "apify/google-search-scraper",
+      "transcript_actor": "topaz_sharingan/youtube-transcript-scraper",
+      "backup_transcript_actor": "starvibe/youtube-video-transcript",
+      "execution_pattern": "video search -> exact video URL -> transcript extraction",
+      "pilot_size": 10,
+      "hard_stop": [
+        "no transcript/captions/detailed notes"
+      ],
+      "default_actor_role": "transcript",
+      "input_template": "youtube_transcript.template.json"
+    },
+    {
+      "category": "repository",
+      "target": 10,
+      "raw_target": 20,
+      "primary_actor": "fascinating_lentil/github-repos-users-issues-scraper",
+      "backup_actor": "ryanclinton/github-repo-search",
+      "execution_pattern": "repository search -> README and metadata extraction",
+      "pilot_size": 10,
+      "hard_stop": [
+        "README absent",
+        "direct relevance absent"
+      ],
+      "default_actor_role": "primary",
+      "input_template": "repository_search.template.json"
+    }
+  ]
+}
